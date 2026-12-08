@@ -27,11 +27,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: e48edcb1ed5d76686794f7a7ed6389c7f4ab1ed3
 workflow-type: tm+mt
-source-wordcount: 1363
+source-wordcount: '1363'
 ht-degree: 9%
-
 ---
-
 # 使用自定义搜索 Facet {#use-custom-search-facets}
 
 管理员可以将搜索谓词添加到[!UICONTROL 筛选器]面板以自定义搜索并使搜索功能通用。
@@ -42,7 +40,7 @@ Brand Portal支持[面向已批准品牌资产的细粒度搜索](../using/brand
 
 >[!NOTE]
 >
->Experience Manager Assets允许组织将自定义搜索表单从AEM Author[&#128279;](../using/publish-schema-search-facets-presets.md#publish-search-facets-to-brand-portal)发布到Brand Portal，而不是在Brand Portal上重新创建相同的表单。
+>Experience Manager Assets允许组织将自定义搜索表单从AEM Author](../using/publish-schema-search-facets-presets.md#publish-search-facets-to-brand-portal)发布到Brand Portal，而不是在Brand Portal上重新创建相同的表单。[
 
 ## 将搜索谓词添加到“筛选器”面板 {#add-a-search-predicate}
 
@@ -62,7 +60,7 @@ Brand Portal支持[面向已批准品牌资产的细粒度搜索](../using/brand
 
    ![](assets/edit-search-form-1.png)
 
-1. 在[!UICONTROL 编辑搜索表单]页中，将谓词从[!UICONTROL 选择谓词]选项卡拖到主窗格。 例如，拖动&#x200B;**[!UICONTROL 属性谓词]**。
+1. 在[!UICONTROL 编辑搜索表单]页中，将谓词从[!UICONTROL Select谓词]选项卡拖到主窗格。 例如，拖动&#x200B;**[!UICONTROL 属性谓词]**。
 
    **[!UICONTROL 属性]**&#x200B;字段显示在主窗格中，右侧的&#x200B;**[!UICONTROL 设置]**&#x200B;选项卡显示属性谓词。
 
@@ -74,8 +72,8 @@ Brand Portal支持[面向已批准品牌资产的细粒度搜索](../using/brand
 
 1. 在&#x200B;**[!UICONTROL 设置]**&#x200B;选项卡中，输入属性谓词的标签、占位符文本和说明。
 
-   * 如果要根据指定的属性值允许对资产进行部分短语搜索（和通配符搜索），请选择&#x200B;**[!UICONTROL 部分搜索]**。 默认情况下，谓词支持全文搜索。
-   * 如果希望基于属性值的资源搜索不区分大小写，请选择&#x200B;**[!UICONTROL 忽略大小写]**。 默认情况下，搜索筛选器中的属性值搜索是区分大小写的。
+   * 如果要允许根据指定的属性值对资源进行部分短语搜索（和通配符搜索），则Select **[!UICONTROL 部分搜索]**。 默认情况下，谓词支持全文搜索。
+   * 如果您希望基于属性值的资源搜索不区分大小写，Select **[!UICONTROL 忽略大小写]**。 默认情况下，搜索筛选器中的属性值搜索是区分大小写的。
 
    >[!NOTE]
    >
