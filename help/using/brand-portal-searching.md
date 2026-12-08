@@ -60,7 +60,7 @@ ht-degree: 3%
    >* Omnisearch中至少需要3个字符才能显示搜索建议。
    >* 在搜索`mountain biking`时，Omnisearch返回搜索结果中元数据字段中同时具有`mountain`和`biking`可用的所有资源。 例如，`Title`字段中的`mountain`和`Description`字段中的`biking`。 这两个术语必须在元数据字段中可用，才能显示在搜索结果中。 但是，Omnisearch会在搜索结果中返回资产，即使智能标记元数据字段中只有两个术语之一可用。 例如，假设某个资产将`mountain`作为智能标记，但在任何其他元数据字段中缺少`biking`。 然后搜索`mountain biking`。 Omnisearch仍会在搜索结果中返回资产。 此工作流可确保不会遗漏具有相关标记的资产。
 
-1. 从下拉列表中显示的相关建议中进行选择，以快速访问相关资源。
+1. Select ，以快速访问相关资源。
 
    ![](assets/assets-search-result.png)
 
