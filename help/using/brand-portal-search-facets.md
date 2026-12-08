@@ -40,7 +40,7 @@ Brand Portal支持[面向已批准品牌资产的细粒度搜索](../using/brand
 
 >[!NOTE]
 >
->Experience Manager Assets允许组织将自定义搜索表单从AEM Author](../using/publish-schema-search-facets-presets.md#publish-search-facets-to-brand-portal)发布到Brand Portal，而不是在Brand Portal上重新创建相同的表单。[
+>Experience Manager Assets允许组织将自定义搜索表单从AEM Author[&#128279;](../using/publish-schema-search-facets-presets.md#publish-search-facets-to-brand-portal)发布到Brand Portal，而不是在Brand Portal上重新创建相同的表单。
 
 ## 将搜索谓词添加到“筛选器”面板 {#add-a-search-predicate}
 
